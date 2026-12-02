@@ -182,3 +182,5 @@ def run_sam():
         #Also keep a separate tally of the merging stars, for the bulge-formation check above
         # np.add.at(trees['m_merged'], sat_desc_indices, ...) #You fill this in!
         np.add.at(trees['m_merged'], sat_desc_indices, (1-f_ICL)*sm[sat_and_desc_exists])
+
+    return trees
